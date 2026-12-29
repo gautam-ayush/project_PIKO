@@ -1,0 +1,6 @@
+.venv/
+data/
+model/*
+!model/README.txt
+bin/
+__pycache__/
