@@ -1,0 +1,7 @@
+pynput
+pyautogui
+pyperclip
+psutil
+pillow
+send2trash
+pywinauto; sys_platform == "win32"
